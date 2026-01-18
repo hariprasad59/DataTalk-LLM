@@ -1,0 +1,23 @@
+# DataTalk - Conversational Data Analysis & Auto-Visualization System
+# ================================================================
+
+# Core Dependencies
+streamlit>=1.38.0
+pandas>=2.1.0
+numpy>=1.24.0
+plotly>=5.18.0
+
+# LLM Integration
+groq>=0.4.0
+python-dotenv>=1.0.0
+
+# Data Processing
+openpyxl>=3.1.0
+xlrd>=2.0.1
+scipy>=1.11.0
+
+# Additional utilities
+watchdog>=4.0.0
+
+# Statistical Analysis (for distribution tests)
+# scipy already included above
